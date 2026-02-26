@@ -482,6 +482,17 @@
                     "fa_icon": "fas fa-save",
                     "help_text": "Turn on saving minimizer information in the kraken2 report thus increasing to an eight column layout.\n\nAdds `--report-minimizer-data` to the kraken2 command."
                 },
+                "kraken2_use_daemon": {
+                    "type": "boolean",
+                    "fa_icon": "fas fa-memory",
+                    "description": "Use k2 classify --use-daemon to keep the Kraken2 database in memory across samples in a batch, avoiding repeated database loading."
+                },
+                "kraken2_batch_size": {
+                    "type": "integer",
+                    "default": 10,
+                    "fa_icon": "fas fa-layer-group",
+                    "description": "Number of samples to process per KRAKEN2_BATCH job when kraken2_use_daemon is enabled."
+                },
                 "run_krakenuniq": {
                     "type": "boolean",
                     "fa_icon": "fas fa-toggle-on",
